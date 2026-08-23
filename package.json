@@ -4,9 +4,9 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "build": "npx tsc",
-    "start": "node dist/main.js",
-    "dev": "npx tsc && node dist/main.js",
+    "build": "node init && npx tsc",
+    "start": "node init && node dist/main.js",
+    "dev": "node init && npx tsc && node dist/main.js",
     "test": "vitest --run"
   },
   "keywords": [],
@@ -15,6 +15,8 @@
   "description": "",
   "devDependencies": {
     "@types/node": "^26.2.0",
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2",
     "typescript": "^7.0.2",
     "vitest": "^4.1.11"
   }
